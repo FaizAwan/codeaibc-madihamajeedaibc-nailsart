@@ -1,0 +1,66 @@
+/* ============================================================
+   NailMuse — responsive.css
+   Mobile-first breakpoints: 1024 · 900 · 760 · 560 · 380
+   ============================================================ */
+
+/* ---------- Large tablets / small laptops ---------- */
+@media (max-width:1024px){
+  .masonry{columns:3}
+  .collection-grid{grid-template-columns:repeat(2,1fr)}
+  .trend-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+
+/* ---------- Tablets ---------- */
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;text-align:center}
+  .hero p{margin-inline:auto}
+  .hero-cta,.hero-stats{justify-content:center}
+  .hero-media{max-width:440px;margin:0 auto}
+  .hero-badge{left:0}
+  .about-grid{grid-template-columns:1fr}
+  .about-media{max-width:420px;margin:0 auto}
+}
+
+/* ---------- Large phones / small tablets ---------- */
+@media (max-width:760px){
+  .masonry{columns:2;column-gap:16px}
+  .m-item{margin-bottom:16px}
+  .trend-grid{grid-template-columns:1fr}
+  .detail-meta{grid-template-columns:1fr}
+  .gallery-toolbar{flex-direction:column;align-items:stretch}
+  .search-wrap{max-width:none}
+  #sortSelect{width:100%}
+  .related-grid{grid-template-columns:repeat(3,1fr)}
+}
+
+/* ---------- Phones ---------- */
+@media (max-width:560px){
+  .collection-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:24px;flex-wrap:wrap}
+  .hero-stats>div{min-width:100px}
+  .masonry{columns:2}
+  .newsletter{padding:36px 22px}
+  #newsletterForm{flex-direction:column}
+  #newsletterForm .btn{width:100%}
+  .nav-actions .btn{display:none}   /* hide the Contact-style CTA, keep icons */
+  .modal{padding:10px}
+  .modal-actions .btn{flex:1}
+  #toTop{bottom:18px;right:18px}
+  #toast{bottom:18px;width:max-content;max-width:92vw}
+}
+
+/* ---------- Very small phones ---------- */
+@media (max-width:380px){
+  .masonry{columns:1}
+  .related-grid{grid-template-columns:repeat(2,1fr)}
+  .hero h1{font-size:2rem}
+  .logo{font-size:1.2rem}
+}
+
+/* ---------- Wide desktops ---------- */
+@media (min-width:1440px){
+  .masonry{columns:4;column-gap:26px}
+  .container{width:min(1280px,90%)}
+}

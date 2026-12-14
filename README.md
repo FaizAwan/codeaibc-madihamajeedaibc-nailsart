@@ -1,2 +1,5 @@
-# codeaibc-madihamajeedaibc-nailsart
-nailsart by madiha
+# nailsart
+
+Built by **madiha** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/madihamajeedaibc/nailsart/
